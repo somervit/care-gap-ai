@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+.env
+.venv/
+venv/
+*.egg-info/
+.DS_Store
