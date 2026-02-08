@@ -138,7 +138,7 @@ export default function Dashboard({ onNavigate }) {
           <div className="card-header">
             <h3 className="card-title">Perinatal Behavioral Health</h3>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+          <div className="grid-2" style={{ gap: 16 }}>
             <div>
               <div className="kpi-label">Pregnant Patients</div>
               <div style={{ fontSize: 24, fontWeight: 700, color: 'var(--text-bright)' }}>

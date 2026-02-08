@@ -139,7 +139,7 @@ export default function EPDSPanel({ selectedPatient, onPatientSelect }) {
           {/* EPDS Scale Reference */}
           <div className="card">
             <h3 className="card-title" style={{ marginBottom: 16 }}>EPDS Score Interpretation</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12 }}>
+            <div className="grid-4">
               {[
                 { range: '0-9', level: 'Low Risk', color: 'var(--success)', action: 'Routine follow-up' },
                 { range: '10-12', level: 'Moderate', color: 'var(--warning)', action: 'Monitor at next visit' },

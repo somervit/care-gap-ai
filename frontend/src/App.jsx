@@ -26,12 +26,14 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <div className="header-left">
-          <div className="logo">
-            <span className="logo-icon">+</span>
-            <div>
-              <h1>CareGap AI</h1>
-              <p className="tagline">Intelligent Patient Care Management</p>
+        <div className="header-top">
+          <div className="header-left">
+            <div className="logo">
+              <span className="logo-icon">+</span>
+              <div>
+                <h1>CareGap AI</h1>
+                <p className="tagline">Intelligent Patient Care Management</p>
+              </div>
             </div>
           </div>
         </div>

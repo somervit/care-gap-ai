@@ -85,7 +85,7 @@ export default function CampaignView() {
             <span className="badge badge-success">Just Completed</span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16, marginBottom: 16 }}>
+          <div className="grid-4" style={{ gap: 16, marginBottom: 16 }}>
             <div>
               <div className="kpi-label">Patients</div>
               <div style={{ fontSize: 24, fontWeight: 700, color: 'var(--text-bright)' }}>
@@ -220,7 +220,7 @@ export default function CampaignView() {
       {/* Outreach Cadence Reference */}
       <div className="card" style={{ marginTop: 16 }}>
         <h3 className="card-title" style={{ marginBottom: 16 }}>AI Outreach Cadence</h3>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 8 }}>
+        <div className="grid-6">
           {[
             { day: 'Day 1', channel: 'SMS', desc: 'Initial reminder', color: 'var(--info)' },
             { day: 'Day 3', channel: 'AI Voice', desc: 'AI phone call', color: 'var(--primary)' },

@@ -130,7 +130,7 @@ export default function VoiceSimulator({ selectedPatient, onSelectPatient }) {
           {result && callState === 'completed' && (
             <div className="card">
               <h3 className="card-title" style={{ marginBottom: 12 }}>Call Summary</h3>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+              <div className="grid-2">
                 <div>
                   <div className="kpi-label">Outcome</div>
                   <span className={`badge ${
@@ -179,7 +179,7 @@ export default function VoiceSimulator({ selectedPatient, onSelectPatient }) {
           )}
 
           <div ref={transcriptRef} className="transcript" style={{
-            minHeight: 400,
+            minHeight: 250,
             border: 'none',
             borderRadius: 0,
           }}>
@@ -189,7 +189,8 @@ export default function VoiceSimulator({ selectedPatient, onSelectPatient }) {
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                height: 400,
+                minHeight: 250,
+                padding: '40px 20px',
                 color: 'var(--text-dim)',
               }}>
                 <div style={{ fontSize: 48, marginBottom: 16 }}>&#9742;</div>
@@ -203,7 +204,8 @@ export default function VoiceSimulator({ selectedPatient, onSelectPatient }) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                height: 400,
+                minHeight: 250,
+                padding: '40px 20px',
               }}>
                 <div className="spinner" />
                 <span style={{ color: 'var(--text-dim)' }}>Dialing {selectedPatient?.phone}...</span>
